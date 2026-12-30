@@ -1,0 +1,33 @@
+{
+ "id": "/visuovestibulaire/telecommande",
+ "name": "Télécommande Lumen",
+ "short_name": "Lumen télé",
+ "description": "Pilote les exercices Lumen depuis un téléphone ou une tablette.",
+ "lang": "fr",
+ "start_url": "/visuovestibulaire/telecommande_vr.html",
+ "scope": "/visuovestibulaire/",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0b0c0e",
+ "theme_color": "#0b0c0e",
+ "icons": [
+  {
+   "src": "assets/icones/telecommande-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icones/telecommande-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icones/telecommande-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
