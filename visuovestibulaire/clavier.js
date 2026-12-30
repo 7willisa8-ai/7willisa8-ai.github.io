@@ -16,7 +16,7 @@ async function press(i){ if (busy || i < 0) return; const c = K[i].c; if (c === 
   busy = true; msg = 'Vérification…'; draw(); let ok = null; try{ ok = await window.__porte.essayer(code); }catch(e){ msg = 'Connexion impossible, réessayez'; code = ''; busy = false; draw(); return; }
   if (!ok){ msg = 'Ce code n’est pas reconnu'; code = ''; busy = false; draw(); return; }
   accepte('Code accepté.'); }
-function accepte(t){ busy = true; msg = t + ' Si rien ne s’ouvre, relancez Lumen'; draw(); setTimeout(async () => { const s = R.xr.getSession(); if (s) await s.end().catch(() => {}); location.reload(); }, 1600); }
+function accepte(t){ busy = true; msg = t + ' Fermez Lumen, puis rouvrez-la.'; draw(); setTimeout(async () => { const s = R.xr.getSession(); if (s) await s.end().catch(() => {}); location.reload(); }, 4500); }
 window.__porte.accord = () => accepte('Casque autorisé.');
 const ray = new T.Raycaster(), M = new T.Matrix4(), dot = new T.Mesh(new T.CircleGeometry(0.008, 24), new T.MeshBasicMaterial({color:0xffffff, depthTest:false, transparent:true, toneMapped:false})); dot.renderOrder = 9; S.add(dot);
 const hit = o => { M.identity().extractRotation(o.matrixWorld); ray.ray.origin.setFromMatrixPosition(o.matrixWorld); ray.ray.direction.set(0, 0, -1).applyMatrix4(M); const h = ray.intersectObject(P)[0]; if (!h) return -1; dot.position.copy(h.point).add(new T.Vector3(0, 0, 0.004)); dot.visible = true; const X = h.uv.x*W, Y = (1 - h.uv.y)*H; return K.findIndex(k => X > k.x && X < k.x + k.w && Y > k.y && Y < k.y + k.h); };
