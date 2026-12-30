@@ -1,0 +1,19 @@
+{
+  "id": "/visuovestibulaire/",
+  "name": "Lumen by Parcours Visuel",
+  "short_name": "Lumen",
+  "description": "Exercices visuo-vestibulaires en réalité virtuelle et mixte, à utiliser sous supervision d’un professionnel.",
+  "lang": "fr",
+  "start_url": "/visuovestibulaire/?installe=1",
+  "scope": "/visuovestibulaire/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#050914",
+  "theme_color": "#050914",
+  "categories": ["health", "medical"],
+  "icons": [
+    {"src": "assets/icones/lumen-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icones/lumen-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icones/lumen-masque-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

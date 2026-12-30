@@ -1,0 +1,29 @@
+Ressources photoréalistes (licences libres)
+- env_prairie_1k.hdr : « Spruit Sunrise », Greg Zaal, Poly Haven (CC0), via les exemples three.js
+- parquet_*.jpg, brique_*.jpg : textures des exemples three.js (MIT)
+- fauteuil.glb : « SheenChair », Khronos glTF Sample Models (CC BY 4.0, Wayfair), via les exemples three.js — compressé (WebP 1024)
+- tasse.glb : « coffeeMug », exemples three.js — compressé (WebP 1024)
+- herbe.jpg : « grasslight-big », exemples three.js (MIT) — réduit à 1024
+- eau_normales.jpg : « waternormals », exemples three.js (MIT)
+- env_ville_1k.hdr : « Pedestrian Overpass », Poly Haven (CC0), via les exemples three.js
+- voie_lactee_4k.jpg : cube « MilkyWay » des exemples three.js, converti en panorama
+- terre_jour_4k.jpg, terre_nuit_4k.jpg, terre_nuages.png : textures « planets/earth » des exemples three.js (images NASA, domaine public)
+- femme.glb : « Michelle » (Mixamo / Adobe), via les exemples three.js — compressé
+- homme.glb : avatar Ready Player Me, via les exemples three.js — compressé
+- marche.glb : animations « Soldier » (Mixamo), via les exemples three.js — utilisées pour la marche et le repos
+- oiseau.glb : « Stork » (mirada.com / ro.me), via les exemples three.js
+- voiture.glb : « Ferrari 458 Italia » (vicent091036, CC BY 4.0), via les exemples three.js — intérieur retiré, allégé à 25 000 triangles
+- voiture_bord.glb : même modèle « Ferrari 458 Italia » (CC BY 4.0), complet avec son intérieur, compressé (meshopt)
+- poisson.glb : Barramundi Fish, Khronos glTF Sample Assets (Microsoft), licence CC0 1.0 — https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BarramundiFish (textures réduites, maillage simplifié)
+intro-lumen.mp4 : animation « Lumen by Parcours Visuel » fournie par le cabinet, générée avec Gemini (début raccourci).
+rb_m1…rb_m7.glb, rb_f1…rb_f7.glb, rb_*_walk/idle/sit.glb : personnages et animations Microsoft Rocketbox (licence MIT), github.com/microsoft/Microsoft-Rocketbox — convertis et allégés (textures 512–1024).
+lumen_blanc.svg, lumen_fonce.svg : logo « Lumen by Parcours Visuel » redessiné d'après la vidéo du cabinet ; signature en Raleway (licence SIL OFL).
+maisons.glb, maison_1…3.webp : « House 1, 2, 3 » de Cole Biesemeyer et Nate Koenig (Gazebo models, github.com/osrf/gazebo_models), licence CC BY 3.0 — modifiées : enduits et toitures recolorés, modèles regroupés et allégés.
+vegetation.glb, feuillage.webp, ecorce_*.webp, arbres_loin.webp : arbres et buissons générés avec EZ-Tree de Daniel Greenheck (github.com/dgreenheck/ez-tree, licence MIT), allégés pour le casque ; écorces Poly Haven et TextureCan.
+roches.glb, roche_*.webp, herbier.webp : scène « Underwater » de la bibliothèque Babylon.js (github.com/BabylonJS/Assets), licence CC BY 4.0 — rochers séparés, textures compressées, herbier recoloré.
+anemone.glb, anemone_*.webp : « Scatter Anemone » d'Eric Chadwick (Khronos glTF Sample Assets), licence CC BY 4.0 — modèle allégé, texture rendue neutre pour varier les couleurs.
+- opti.webp : personnage Opti original de l’application, rendu depuis sa propre scène 3D
+- Main visible sur les vignettes « Réalité mixte » : modèle generic-hand, WebXR Input Profiles (licence MIT).
+- astres/ (planètes, anneaux, nuages de gaz, Voie lactée) : images générées pour l'application ; Terre : textures ci-dessus.
+- astres/ciel.json : étoiles et constellations réelles, d'après d3-celestial (Olaf Frohn, licence BSD 3 clauses).
+astres/gal_*, quasar, neb_*, amas_omega, planètes jade à lagune : images calculées pour Lumen (aucune photo d'origine). Positions réelles dans le ciel, tailles agrandies ; aspect des exoplanètes imaginé.
