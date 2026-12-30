@@ -12,8 +12,8 @@
   "theme_color": "#050914",
   "categories": ["health", "medical"],
   "icons": [
-    {"src": "assets/icones/lumen-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "assets/icones/lumen-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "assets/icones/lumen-masque-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {"src": "assets/icones/opti-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icones/opti-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icones/opti-masque-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }
