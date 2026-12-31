@@ -7,7 +7,7 @@
  "start_url": "/visuovestibulaire/stelora.html",
  "scope": "/visuovestibulaire/",
  "display": "standalone",
- "orientation": "landscape",
+ "orientation": "any",
  "background_color": "#070b1a",
  "theme_color": "#070b1a",
  "categories": [
