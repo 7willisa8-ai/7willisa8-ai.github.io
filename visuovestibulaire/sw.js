@@ -23,5 +23,5 @@ self.addEventListener('fetch', e => {
     return; }
   e.respondWith(page(e, r, u));
 });
-function page(e, r, u){ const key = u.origin + u.pathname, net = () => fetch(r).then(a => { if (a.ok && a.status === 200){ const c = a.clone(); e.waitUntil(caches.open(C).then(k => k.put(key, c)).catch(() => {})); } return a; });
+function page(e, r, u){ const key = u.origin + u.pathname, frais = /\/stelora(\.html|-version\.json)$/.test(u.pathname) ? () => fetch(u.href, {cache:'no-cache'}).then(a => a.redirected ? fetch(r) : a) : () => fetch(r), net = () => frais().then(a => { if (a.ok && a.status === 200){ const c = a.clone(); e.waitUntil(caches.open(C).then(k => k.put(key, c)).catch(() => {})); } return a; });
   return caches.open(C).then(k => k.match(key)).then(h => h ? Promise.race([net().then(a => a.ok ? a : h, () => h), new Promise(z => setTimeout(() => z(h), 4000))]) : net()); }
