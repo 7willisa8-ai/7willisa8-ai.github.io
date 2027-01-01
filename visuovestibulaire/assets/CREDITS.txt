@@ -27,3 +27,5 @@ anemone.glb, anemone_*.webp : « Scatter Anemone » d'Eric Chadwick (Khronos glT
 - astres/ (planètes, anneaux, nuages de gaz, Voie lactée) : images générées pour l'application ; Terre : textures ci-dessus.
 - astres/ciel.json : étoiles et constellations réelles, d'après d3-celestial (Olaf Frohn, licence BSD 3 clauses).
 astres/gal_*, quasar, neb_*, amas_omega, planètes jade à lagune : images calculées pour Lumen (aucune photo d'origine). Positions réelles dans le ciel, tailles agrandies ; aspect des exoplanètes imaginé.
+
+Stelora, voix du commandant (assets/stelora/voix) : synthèse Piper, voix « norman » et « cori » de Bryce Beattie, entraînées sur des enregistrements LibriVox du domaine public.
